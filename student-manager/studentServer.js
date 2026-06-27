@@ -1,15 +1,16 @@
 const fs=require("fs")
 function getStudent(){
     try{
-        const students = JSON.parse(
-            fs.readFileSync("students.json")
+        const students =JSON.parse(
+            fs.readFileSync(filepath)
         );
         return students;
     }
     catch(error){
-        console.log("Error reading students file");
+        console.log(error.message);
         return [];
     }
+
 }
 function showStudent(){
     try{
@@ -35,7 +36,7 @@ function addStudent(name, marks){
     });
 
     fs.writeFileSync(
-        "students.json",
+        "filepath",
         JSON.stringify(students)
     );
     console.log("student added successfully");
@@ -46,7 +47,7 @@ catch(error){
 }
 function findStudent(name){
     try{
-    let students =JSON.parse(fs.readFileSync("students.json"));
+    let students =JSON.parse(fs.readFileSync("filepath"));
     for(let student of students){
         if(student.name===name){
             return student;
@@ -66,7 +67,7 @@ function deleteStudent(name){
         student=>student.name!==name
     );
     fs.writeFileSync(
-        "students.json",
+        "filepath",
         JSON.stringify(updateStudent)
     );
     console.log("student deleted successfully")
@@ -84,7 +85,7 @@ function updateMarks(name, newMarks){
                 student.marks = newMarks;
 
                 fs.writeFileSync(
-                    "students.json",
+                    "filepath",
                     JSON.stringify(students)
                 );
 
