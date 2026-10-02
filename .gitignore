@@ -1,0 +1,21 @@
+cat > .gitignore <<'EOF'
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases and generated data
+my_chroma_db/
+chroma_db/
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
+EOF
