@@ -1,0 +1,13 @@
+Disaster management systems use different types of sensors
+to monitor environmental conditions. Seismic sensors can be
+used to detect earthquakes, while water-level sensors can
+help monitor floods.
+
+Cloud computing can be used to process sensor data. AWS Lambda
+provides serverless computing capabilities and can process
+incoming events without requiring the application to manage
+servers.
+
+Machine learning models can also be used for disaster detection.
+These models can analyze sensor data and identify patterns that
+may indicate an approaching disaster.
